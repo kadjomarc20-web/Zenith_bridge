@@ -17,7 +17,7 @@ const VITRINE = [
   { id: 69, image: '/image/detoure/adidas_campus_blk_white.webp' },
 ];
 
-// On complète avec les infos du catalogue (nom, prix, catégorie) : une seule source de vérité.
+// On complète avec les infos du catalogue (nom, catégorie) : une seule source de vérité.
 export const vitrineSneakers = VITRINE
   .map((v) => {
     const p = produits.find((x) => x.id === v.id);

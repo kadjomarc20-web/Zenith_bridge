@@ -123,7 +123,7 @@ L'effet « flottant » exige une photo **détourée** (fond transparent), une pa
 3. Place le fichier dans `public/image/detoure/`.
 4. Ajoute une ligne dans `src/data/vitrineSneakers.js` : `{ id: <id du produit>, image: '/image/detoure/nom.webp' }`.
 
-Le nom et le prix sont repris automatiquement du catalogue (`data/produits.js`).
+Le nom est repris automatiquement du catalogue (`data/produits.js`). Les prix ne sont jamais affichés sur le site : le client les demande sur WhatsApp.
 Les 8 images actuelles ont été détourées automatiquement pour la démonstration :
 les remplacer par les photos officielles des fournisseurs donnera un rendu encore plus net.
 
@@ -138,7 +138,8 @@ les remplacer par les photos officielles des fournisseurs donnera un rendu encor
   grande et nette, ses voisines plus petites et plus pâles, et légèrement tournées en 3D sur ordinateur.
   Sur mobile, on glisse du doigt (défilement natif aimanté sur chaque carte). Sur ordinateur : flèches,
   trackpad, clavier ← →, ou clic sur une carte voisine pour la centrer. Sous la carte : catégorie, nom,
-  **prix**, « Voir le produit » et « Commander » (WhatsApp pré-rempli). Fonctionne avec les photos actuelles,
+  « Voir le produit » et « Commander » (WhatsApp pré-rempli, le client y demande le prix). Les prix ne sont
+  volontairement **jamais affichés** sur le site. Fonctionne avec les photos actuelles,
   pour tous les produits et tous les filtres.
 - **Filtres** par catégorie et sous-catégorie (`components/catalogue/CategoryFilters.jsx`). Sur mobile,
   ils tiennent sur une ligne qui défile horizontalement et se recentre sur le filtre actif.
