@@ -49,7 +49,7 @@ export default function Vitrine({ produits, labelFor }) {
               to={ficheUrl(p)}
               data-cf-card
               aria-current={i === active ? 'true' : undefined}
-              aria-label={`${p.nom}, ${p.prix}`}
+              aria-label={p.nom}
               onClick={(e) => { if (i !== active) { e.preventDefault(); cf.current.scrollTo(i); } }}
               className="shrink-0 snap-center w-[64vw] max-w-[320px] sm:w-[300px]"
             >

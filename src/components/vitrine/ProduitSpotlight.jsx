@@ -1,5 +1,6 @@
 // src/components/vitrine/ProduitSpotlight.jsx
-// Infos du produit mis en avant (vitrine, orbite) : catégorie, nom, prix,
+// Infos du produit mis en avant (vitrine, orbite) : catégorie, nom,
+// (les prix ne sont volontairement jamais affichés sur le site),
 // liens vers la fiche et WhatsApp. Le texte change avec une petite animation.
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
@@ -23,12 +24,11 @@ export default function ProduitSpotlight({ produit, url, label, align = 'left' }
       <h3 data-info-line className="text-3xl md:text-4xl font-extrabold uppercase leading-tight text-slate-900 dark:text-white">
         {produit.nom}
       </h3>
-      <p data-info-line className="text-lg font-semibold text-slate-600 dark:text-slate-300">{produit.prix}</p>
       <div data-info-line className={`flex flex-wrap gap-3 pt-1 ${align === 'center' ? 'justify-center' : ''}`}>
         <Link to={url} className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 transition-colors">
           Voir le produit <ArrowRight size={16} aria-hidden="true" />
         </Link>
-        <a href={whatsappLink(`Bonjour ! Je suis intéressé(e) par "${produit.nom}" (${produit.prix}). Est-il disponible ?`)}
+        <a href={whatsappLink(`Bonjour ! Je suis intéressé(e) par "${produit.nom}". Est-il disponible ? Quel est son prix ?`)}
           target="_blank" rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700 transition-colors">
           <WhatsappIcon className="w-4 h-4" /> Commander

@@ -75,7 +75,7 @@ export default function SneakerOrbit() {
           </button>
         </div>
 
-        <p className="sr-only" aria-live="polite">{produit.nom}, {produit.prix}, paire {active + 1} sur {items.length}</p>
+        <p className="sr-only" aria-live="polite">{produit.nom}, paire {active + 1} sur {items.length}</p>
       </div>
     </section>
   );
